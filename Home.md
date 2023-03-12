@@ -22,6 +22,8 @@ This sketch illustrates the use of the scheduler to run three separate tasks:
 * loop2 - the second task where the state of LED2 is flipped every one-tenth of one second
 * loop3 - the third task that reads input characters to toggle the state of LED3
 
+setup() initiates the execution of the auxiliary tasks, loop2 and loop3, with the startLoop() method. The primary task is effectively default loop function.
+
 The Serial Monitor has two roles:
 * display messages from the sketch
 * permit user to enter characters (_viz_. 0 or 1) to toggle the state of LED3
@@ -29,6 +31,9 @@ The Serial Monitor has two roles:
 # Libraries
 ## Scheduler
 The Scheduler library enables the Arduino to run multiple tasks concurrently without interrupting each other. It conforms to the cooperative scheduler model with the CPU switching from one task to another upon receiving control from the tasks through the **yield()** method. 
+
+### Include
+`#include <Scheduler.h>`
 
 ### Methods
 The methods in this library are:
