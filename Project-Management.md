@@ -1,7 +1,9 @@
 ```mermaid
   gantt
     dateFormat  YYYY-MM-DD
+    axisFormat  %M:%D
     title Arduino GIGA R1 WiFi evaluations
+    %% https://mermaid.js.org/syntax/gantt.html
 
         section Arduino library examples
         Hello GIGA                :done,    des1, 2023-03-01,2023-03-10
