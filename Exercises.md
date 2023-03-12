@@ -20,8 +20,10 @@ setup() initiates the execution of the auxiliary tasks, loop2 and loop3, with th
 
 ```mermaid
   sequenceDiagram
-    setup->>+loop2: launch task
-    setup->>+loop3: launch task
+    setup->>+loop2: launch 2nd task
+    loop2->>-setup: started
+    setup->>+loop3: launch 3rd task
+    loop3->>-setup: started
     setup->>+loop: transfer control
 ```
 
