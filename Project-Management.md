@@ -10,7 +10,7 @@
         Hello Ethernet            :         des4, after des3, 5d
 
         section Custom examples
-        Basic speed test          :crit, active, des5, 2023-03-011, 5d
+        Basic speed test          :crit, active, des5, 2023-03-11, 5d
         Multi-core test           :crit, active, after des5, 2d
         Create tests for parser             :crit, active, 3d
         Future task in critical line        :crit, 5d
