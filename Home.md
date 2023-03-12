@@ -6,12 +6,10 @@ This site is a repository for very simple and introductory exercises with the Ar
 
 # [Exercises](https://github.com/baqwas/giga/wiki/Exercises)
 
-# [Libraries]()
-
+# [Libraries](https://github.com/baqwas/giga/wiki/Libraries)
 
 # [Project Management](https://github.com/baqwas/giga/wiki/Project-Management)
 
 # References
-[Arduino GIGA R1 WiFi Overview](https://docs.arduino.cc/hardware/giga-r1-wifi)
-
+[Arduino GIGA R1 WiFi Overview](https://docs.arduino.cc/hardware/giga-r1-wifi)<br></br>
 [Scheduler](https://www.arduino.cc/reference/en/libraries/scheduler/)
