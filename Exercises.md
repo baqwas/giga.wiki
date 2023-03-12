@@ -19,10 +19,10 @@ This sketch illustrates the use of the scheduler to run three separate tasks:
 setup() initiates the execution of the auxiliary tasks, loop2 and loop3, with the startLoop() method. The primary task is effectively default loop function.
 
 ```mermaid
-sequenceDiagram
-  setup->>+loop2: launch task
-  setup->>+loop3: launch task
-  setup->>loop: transfer control
+  sequenceDiagram
+    setup->>+loop2: launch task
+    setup->>+loop3: launch task
+    setup->>+loop: transfer control
 ```
 
 The Serial Monitor has two roles:
