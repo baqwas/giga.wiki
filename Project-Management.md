@@ -1,8 +1,7 @@
 ```mermaid
   gantt
     dateFormat  YYYY-MM-DD
-    displayDate %MM-%DD
-    title Adding GANTT diagram functionality to mermaid
+    title Arduino GIGA R1 WiFi evaluations
 
         section Arduino library examples
         Hello GIGA                :done,    des1, 2023-03-01,2023-03-10
