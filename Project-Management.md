@@ -1,6 +1,6 @@
 ```mermaid
   gantt
-  dateFormat MM-DD
+  dateFormat YYYY-MM-DD
   title Tentative Plan for Arduino GIGA R1 WiFi project
 
   section Arduino examples
