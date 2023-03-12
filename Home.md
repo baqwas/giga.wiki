@@ -40,6 +40,8 @@ The methods in this library are:
 * [Scheduler.startLoop()](https://www.arduino.cc/reference/en/libraries/scheduler/scheduler.startloop)
 * [yield()](https://www.arduino.cc/reference/en/libraries/scheduler/yield)
 
+# [Project Management]()
+
 # References
 [Arduino GIGA R1 WiFi Overview](https://docs.arduino.cc/hardware/giga-r1-wifi)
 
