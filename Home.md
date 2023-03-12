@@ -37,4 +37,5 @@ The methods in this library are:
 
 # References
 [Arduino GIGA R1 WiFi Overview](https://docs.arduino.cc/hardware/giga-r1-wifi)
+
 [Scheduler](https://www.arduino.cc/reference/en/libraries/scheduler/)
