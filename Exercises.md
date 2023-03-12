@@ -25,6 +25,7 @@ setup() initiates the execution of the auxiliary tasks, loop2 and loop3, with th
     participant L3 as loop3
     participant L as loop
     S->>+L2: launch 2nd task
+    L2->>-S: started
 
 ```
 
