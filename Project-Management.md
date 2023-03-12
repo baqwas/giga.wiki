@@ -1,8 +1,7 @@
 ```mermaid
-%% Example with selection of syntaxes
-        gantt
-        dateFormat  YYYY-MM-DD
-        title Adding GANTT diagram functionality to mermaid
+  gantt
+    dateFormat  YYYY-MM-DD
+    title Adding GANTT diagram functionality to mermaid
 
         section A section
         Completed task            :done,    des1, 2014-01-06,2014-01-08
