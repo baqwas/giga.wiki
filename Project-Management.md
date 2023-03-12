@@ -1,6 +1,5 @@
 ```mermaid
-%% for Arduino GIGA R1 WiFi projects
-  gantt<br></br>
+  gantt
   dateFormat MM-DD
   title Tentative Plan for Arduino GIGA R1 WiFi project
 
