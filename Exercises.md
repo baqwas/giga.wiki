@@ -24,12 +24,12 @@ setup() initiates the execution of the auxiliary tasks, loop2 and loop3, with th
     participant loop2
     participant loop3
     participant loop
-    setup->>+loop2: launch 2nd task
-    loop2->>-setup: started
-    setup->>+loop3: launch 3rd task
-    loop3->>-setup: started
-    loop2->>-loop: yield
-    loop3->>-loop: yield
+    setup->>loop2: launch 2nd task
+    loop2->>setup: started
+    setup->>loop3: launch 3rd task
+    loop3->>setup: started
+    loop2->>loop: yield
+    loop3->>loop: yield
 ```
 
 The Serial Monitor has two roles:
