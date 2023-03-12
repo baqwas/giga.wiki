@@ -1,11 +1,11 @@
 The following Arduino sketches were run on the GIGA board:
-* Blink
+* [Blink](#blink)
 * Hello Blinks
 
 
 These sketches are not dependent on any specific Arduino IDE.
 
-## Blink
+## <a name="blink">Blink</a>
 This sketch is the Basic Arduino Blink example. The main purpose of this sketch is to assess whether:
 * The board has the correct OS
 * Code can be compiled and uploaded to the board
