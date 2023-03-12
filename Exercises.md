@@ -1,6 +1,6 @@
 The following Arduino sketches were run on the GIGA board:
 * [Blink](#blink)
-* Hello Blinks
+* [Hello Blinks](#helloblinks)
 
 
 These sketches are not dependent on any specific Arduino IDE.
@@ -10,7 +10,7 @@ This sketch is the Basic Arduino Blink example. The main purpose of this sketch 
 * The board has the correct OS
 * Code can be compiled and uploaded to the board
 
-## Hello Blinks
+## <a name="helloblinks">Hello Blinks</a>
 This sketch illustrates the use of the scheduler to run three separate tasks:
 * loop - the main task where the state of LED1 is flipped every second
 * loop2 - the second task where the state of LED2 is flipped every one-tenth of one second
