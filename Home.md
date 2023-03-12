@@ -26,6 +26,15 @@ The Serial Monitor has two roles:
 * display messages from the sketch
 * permit user to enter characters (_viz_. 0 or 1) to toggle the state of LED3
 
+# Libraries
+## Scheduler
+The Scheduler library enables the Arduino to run multiple tasks concurrently without interrupting each other. It conforms to the cooperative scheduler model with the CPU switching from one task to another upon receiving control from the tasks through the **yield()** method. 
+
+### Methods
+The methods in this library are:
+* [Scheduler.startLoop()](https://www.arduino.cc/reference/en/libraries/scheduler/scheduler.startloop)
+* [yield()](https://www.arduino.cc/reference/en/libraries/scheduler/yield)
 
 # References
 [Arduino GIGA R1 WiFi Overview](https://docs.arduino.cc/hardware/giga-r1-wifi)
+[Scheduler](https://www.arduino.cc/reference/en/libraries/scheduler/)
