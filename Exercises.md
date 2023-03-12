@@ -31,6 +31,8 @@ setup() initiates the execution of the auxiliary tasks, loop2 and loop3, with th
     S->>+L: transfer control
     L3->>+L: yield
     L2->>+L: yield
+    L->>-L3: coopt
+    L->>-L2: coopt
 
 ```
 
