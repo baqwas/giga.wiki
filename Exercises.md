@@ -28,6 +28,7 @@ setup() initiates the execution of the auxiliary tasks, loop2 and loop3, with th
     L2->>-S: started
     S->>+L3: launch 3rd task
     L3->>-S: started
+    S->>+L: transfer control
 
 ```
 
