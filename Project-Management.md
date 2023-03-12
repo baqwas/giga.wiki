@@ -1,6 +1,7 @@
 ```mermaid
   gantt
     dateFormat  YYYY-MM-DD
+    displayDate %m-%d
     title Adding GANTT diagram functionality to mermaid
 
         section Arduino library examples
