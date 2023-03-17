@@ -1,3 +1,7 @@
+There are two types of examples:
+* Code examples by Arduino
+* Exercises by yours truly
+
 The following Arduino sketches were run on the GIGA board:
 * [Blink](#blink)
 * [Hello Blinks](#helloblinks)
