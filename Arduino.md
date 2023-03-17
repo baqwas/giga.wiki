@@ -38,3 +38,4 @@ setup() initiates the execution of the auxiliary tasks, loop2 and loop3, with th
 
 The Serial Monitor has two roles:
 * display messages from the sketch
+* permit user to enter characters (_viz_. 0 or 1) to toggle the state of LED3
