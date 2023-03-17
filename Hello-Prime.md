@@ -19,14 +19,12 @@ void SieveOfEratosthenes(int n)
 
     for (int p = 2; p*p <= n; p++)    // iterate through range 
     {
-
       if (prime[p] == true)           // If flag is unchanged, then the index is a prime number
       {
           for (int i = p*2; i <= n; i += p) // all multiples of a prime number cannot be prime numbers
               prime[i] = false;
       }
     }
-
 }
 `
 
