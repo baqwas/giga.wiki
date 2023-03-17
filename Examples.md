@@ -1,6 +1,6 @@
 There are two types of examples:
-* Code examples by Arduino
-* Exercises by yours truly
+* Code examples by [Arduino](https://github.com/baqwas/giga/wiki/Arduino)
+* [Exercises]() by yours truly
 
 The following Arduino sketches were run on the GIGA board:
 * [Blink](#blink)
